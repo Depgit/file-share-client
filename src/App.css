@@ -1,0 +1,7 @@
+/* Reset Vite defaults */
+#root {
+  max-width: unset;
+  margin: unset;
+  padding: unset;
+  text-align: unset;
+}
